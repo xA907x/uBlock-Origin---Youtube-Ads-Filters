@@ -1,0 +1,2 @@
+www.youtube.com##tp-yt-paper-dialog.ytd-popup-container.style-scope > .ytd-popup-container.style-scope
+www.youtube.com##.opened
